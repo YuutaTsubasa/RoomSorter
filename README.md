@@ -6,7 +6,7 @@
 - **不會卡死**：點到目前沒有箱子的東西，它會先放進「暫存籃」。暫存籃沒有上限，對應的箱子一出現，籃子裡的東西就自己飛過去。
 - 目前有三個房間：小房間、書房、大掃除。
 
-線上玩：<https://yuutatsubasa.github.io/RoomSorter/>
+線上玩：<https://yuuta-tsubasa.studio/RoomSorter/>（合併到 main 後才會上線）
 
 ## 專案結構
 
