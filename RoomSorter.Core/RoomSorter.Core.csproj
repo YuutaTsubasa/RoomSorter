@@ -1,0 +1,5 @@
+<Project Sdk="NetWasm.Sdk/0.14.2">
+  <PropertyGroup>
+    <TargetFrameworks>net11.0;netwasm0.1</TargetFrameworks>
+  </PropertyGroup>
+</Project>
