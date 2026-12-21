@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <title>整理房間 RoomSorter</title>
+    <style>
+      html, body { height: 100%; margin: 0; }
+      body { background: #e9dfd0; overflow: hidden; touch-action: manipulation; }
+      #stage { height: 100%; display: grid; place-items: center; }
+      #screen { display: block; border-radius: 12px; box-shadow: 0 8px 32px rgba(74, 58, 48, 0.25); touch-action: none; }
+      #loading { position: fixed; inset: 0; display: grid; place-items: center; color: #4a3a30; font: 20px system-ui, sans-serif; }
+    </style>
+  </head>
+  <body>
+    <main id="stage"><canvas id="screen" width="720" height="1280"></canvas></main>
+    <div id="loading">整理中…</div>
+    <script type="module" src="./app.mjs"></script>
+  </body>
+</html>

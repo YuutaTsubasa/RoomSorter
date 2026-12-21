@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RoomSorter.Core/RoomSorter.Core.csproj" />
+  <Project Path="RoomSorter.Core.Tests/RoomSorter.Core.Tests.csproj" />
+  <Project Path="RoomSorter.Desktop/RoomSorter.Desktop.csproj" />
+  <Project Path="RoomSorter.Web/RoomSorter.Web.csproj" />
+</Solution>
